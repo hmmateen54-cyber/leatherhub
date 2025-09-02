@@ -1,0 +1,7 @@
+@include("userpanel.index.header")
+@include("userpanel.index.navbar")
+@include("userpanel.index.carousel")
+@include("userpanel.index.banner")
+@include("userpanel.index.newArrival")
+@include("userpanel.index.footer")
+@include("userpanel.index.script")

@@ -1,0 +1,6 @@
+@include("userpanel.shopFolder.header")
+@include("userpanel.shopFolder.navbar")
+@include("userpanel.shopFolder.hero")
+@include("userpanel.shopFolder.main")
+@include("userpanel.shopFolder.footer")
+@include("userpanel.shopFolder.script")
